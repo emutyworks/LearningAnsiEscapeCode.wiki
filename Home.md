@@ -1,7 +1,10 @@
-Developing games with ANSI escape code. I'm developing a game on a Raspberry Pi Zero. :D
+Developing games with ANSI escape code.  
 
+I started developing games on the Raspberry Pi Zero. :D  
 <a href="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250119.png"><img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250119.png" width="400"></a><br>
 <a href="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/micro.png"><img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/micro.png" width="400"></a><br>
+
+<img src="https://pbs.twimg.com/media/GhP6ECxa4AAX4Lq?format=jpg&name=large" width="400"><br>
 
 
 ## Programming
