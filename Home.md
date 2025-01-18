@@ -1,1 +1,16 @@
-Welcome to the LearningAnsiEscapeCode wiki!
+Developing games with ANSI escape code. I'm developing a game on a Raspberry Pi Zero. :D
+
+## Programming
+https://github.com/emutyworks/LearningAnsiEscapeCode/tree/main/src
+```
+./make.sh
+``` 
+
+## References
+* [ANSI Escape Sequences](https://gist.github.com/fnky/458719343aabd01cfb17a3a4f7296797)
+* [Build your own Command Line with ANSI escape codes](https://www.lihaoyi.com/post/BuildyourownCommandLinewithANSIescapecodes.html)
+* [C Programming - using ANSI escape codes on Windows, macOS and Linux terminals](https://solarianprogrammer.com/2019/04/08/c-programming-ansi-escape-codes-windows-macos-linux-terminals/)
+
+## Tools
+* [micro](https://micro-editor.github.io/)  
+a modern and intuitive terminal-based text editor.
