@@ -19,4 +19,5 @@ https://github.com/emutyworks/LearningAnsiEscapeCode/tree/main/src
 
 ## Tools
 * [micro](https://micro-editor.github.io/)  
-a modern and intuitive terminal-based text editor.
+a modern and intuitive terminal-based text editor.  
+[Default Keys](https://github.com/zyedidia/micro/blob/master/runtime/help/defaultkeys.md)
