@@ -1,6 +1,7 @@
 Developing games with ANSI escape code. I started developing games on the Raspberry Pi Zero. :D  
 ## Change log
 ```
+- Supported multiple palette.
 - Supported overlapping objects.
 - Supported virtual screen RAM.
 ```
