@@ -1,11 +1,13 @@
 Developing games with ANSI escape code.  
 
 I started developing games on the Raspberry Pi Zero. :D  
+[Ver 0.3]  
+<a href="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250202-v03-1.png"><img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250202-v03-1.png" width="400"></a>
+<a href="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250202-v03-2.png"><img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250202-v03-2.png" width="400"></a><br>
+
 [Ver 0.2]  
 <a href="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250119-v02-1.png"><img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250119-v02-1.png" width="400"></a>
 <a href="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250119-v02-2.png"><img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250119-v02-2.png" width="400"></a><br>
-[Ver 0.1]  
-<a href="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250119-v01-1.png"><img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250119-v01-1.png" width="400"></a><br>
 
 <a href="https://x.com/emutyworks/status/1879122703342555208">Raspberry Pi Zero/3B for development.</a><br>
 <img src="https://pbs.twimg.com/media/GhP6ECxa4AAX4Lq?format=jpg&name=large" width="400"><br>
