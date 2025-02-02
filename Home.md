@@ -9,8 +9,8 @@ I started developing games on the Raspberry Pi Zero. :D
 <a href="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250119-v02-1.png"><img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250119-v02-1.png" width="400"></a>
 <a href="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250119-v02-2.png"><img src="https://raw.githubusercontent.com/emutyworks/emutyworks.github.io/master/LearningAnsiEscapeCode/dev-20250119-v02-2.png" width="400"></a><br>
 
-<a href="https://x.com/emutyworks/status/1879122703342555208">Raspberry Pi Zero/3B for development.</a><br>
-<img src="https://pbs.twimg.com/media/GhP6ECxa4AAX4Lq?format=jpg&name=large" width="400"><br>
+<a href="https://x.com/emutyworks/status/1882163994443890960">Raspberry Pi Zero/3B for development.</a><br>
+<img src="https://pbs.twimg.com/media/Gh7I8RLaYAAFE67?format=jpg&name=large" width="400"><br>
 
 ## Change log
 ```
